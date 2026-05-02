@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Official Apology</title>
+<style>
+body {
+  background: white;
+  color: black;
+  font-family: Arial;
+  text-align: center;
+  padding: 100px;
+}
+h1 {
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+p {
+  margin-top: 30px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+<h1>OFFICIAL APOLOGY STATEMENT</h1>
+
+<p>
+I sincerely apologize for my actions.<br><br>
+It was never my intention to hurt anyone.<br><br>
+I take full responsibility and will do better.<br><br>
+Thank you for your understanding.
+</p>
+
+</body>
+</html>
